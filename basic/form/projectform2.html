@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Job Application Form</title>
+</head>
+<body>
+
+<h2>Job Application Form</h2>
+
+<form>
+
+    <fieldset>
+        <legend>Applicant Information</legend>
+
+        <!-- Full Name -->
+        <label for="fullname">Full Name:</label>
+        <input type="text" id="fullname" required>
+        <br><br>
+
+        <!-- Phone -->
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" placeholder="9876543210">
+        <br><br>
+
+        <!-- Date of Birth -->
+        <label for="dob">Date of Birth:</label>
+        <input type="date" id="dob">
+        <br><br>
+
+        <!-- Experience -->
+        <label for="exp">Work Experience:</label>
+        <select id="exp">
+            <option>Fresher</option>
+            <option>1-2 Years</option>
+            <option>3-5 Years</option>
+            <option>5+ Years</option>
+        </select>
+        <br><br>
+
+        <!-- Skills -->
+        <label>Skills:</label>
+        <input type="checkbox"> HTML
+        <input type="checkbox"> CSS
+        <input type="checkbox"> JavaScript
+        <br><br>
+
+        <!-- Resume Upload -->
+        <label for="resume">Upload Resume:</label>
+        <input type="file" id="resume">
+        <br><br>
+
+        <!-- Address -->
+        <label for="address">Address:</label><br>
+        <textarea id="address" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <!-- Buttons -->
+        <button type="submit">Apply Now</button>
+        <button type="reset">Reset</button>
+
+    </fieldset>
+
+</form>
+
+</body>
+</html>

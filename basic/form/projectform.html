@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Form Example</title>
+</head>
+<body>
+<!-- This is a heading shown on the page. -->
+<h2>Student Registration Form</h2> 
+
+
+<!-- This tag creates a form to collect user data.
+All input fields are written inside this tag. -->
+<form>
+     
+    <!-- It also creates a box around the form. -->
+    <fieldset>
+
+        <!-- This gives a title to the fieldset box. -->
+        <legend>Personal Details</legend>
+
+        <!-- Name -->
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name">
+        <br><br>
+        <!-- for="name" connects label with input id="name".
+        type="text" allows user to enter text.
+        placeholder shows light text inside the box. -->
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email">
+        <br><br>
+
+        <!-- Password -->
+        <label for="password">Password:</label>
+        <input type="password" id="password">
+        <br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+
+        <!-- Course Dropdown -->
+        <label for="course">Select Course:</label>
+        <select id="course">
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JavaScript</option>
+        </select>
+        <br><br>
+
+        <!-- Message -->
+        <label for="message">Message:</label>
+        <textarea id="message" rows="4" cols="30"></textarea>
+        <br><br>
+
+        <!-- Submit Button -->
+        <button type="submit">Submit</button>
+
+    </fieldset>
+
+</form>
+</body>
+</html>
